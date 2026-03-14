@@ -1,0 +1,10 @@
+# robots.txt for https://openalgorithms.vercel.app/
+# Updated: 2026-03-06
+
+User-agent: *
+Allow: /
+
+# Disallow auth page from indexing (no SEO value)
+Disallow: /auth
+
+Sitemap: https://openalgorithms.vercel.app/sitemap.xml
